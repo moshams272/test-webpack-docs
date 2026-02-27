@@ -1,0 +1,199 @@
+# Compiler
+
+
+
+## Constructor
+
+## Parameters
+
+- **context** (*string*) - the compilation path
+- **options** (*WebpackOptions*) - options
+
+## Methods
+
+### getCache
+
+
+
+## Parameters
+
+- **name** (*string*) - cache name
+
+## Returns
+
+- *CacheFacade* - the cache facade instance
+
+### getInfrastructureLogger
+
+
+
+## Parameters
+
+- **name** (*any*) - 
+
+## Returns
+
+- *Logger* - a logger with that name
+
+### watch
+
+
+
+## Parameters
+
+- **watchOptions** (*WatchOptions*) - the watcher's options
+- **handler** (*Callback.<Stats>*) - signals when the call finishes
+
+## Returns
+
+- *Watching, undefined* - a compiler watcher
+
+### run
+
+
+
+## Parameters
+
+- **callback** (*Callback.<Stats>*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### runAsChild
+
+
+
+## Parameters
+
+- **callback** (*RunAsChildCallback*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### emitAssets
+
+
+
+## Parameters
+
+- **compilation** (*Compilation*) - the compilation
+- **callback** (*ErrorCallback*) - signals when the assets are emitted
+
+## Returns
+
+- *void* - 
+
+### emitRecords
+
+
+
+## Parameters
+
+- **callback** (*ErrorCallback*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### _emitRecords
+
+
+
+## Parameters
+
+- **callback** (*ErrorCallback*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### readRecords
+
+
+
+## Parameters
+
+- **callback** (*ErrorCallback*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### _readRecords
+
+
+
+## Parameters
+
+- **callback** (*ErrorCallback*) - signals when the call finishes
+
+## Returns
+
+- *void* - 
+
+### createChildCompiler
+
+
+
+## Parameters
+
+- **compilation** (*Compilation*) - the compilation
+- **compilerName** (*string*) - the compiler's name
+- **compilerIndex** (*number*) - the compiler's index
+- **outputOptions** (*Partial.<OutputOptions>*) - the output options
+- **plugins** (*Plugins*) - the plugins to apply
+
+## Returns
+
+- *Compiler* - a child compiler
+
+### createCompilation
+
+
+
+## Parameters
+
+- **params** (*CompilationParams*) - the compilation parameters
+
+## Returns
+
+- *Compilation* - compilation
+
+### newCompilation
+
+
+
+## Parameters
+
+- **params** (*CompilationParams*) - the compilation parameters
+
+## Returns
+
+- *Compilation* - the created compilation
+
+### compile
+
+
+
+## Parameters
+
+- **callback** (*Callback.<Compilation>*) - signals when the compilation finishes
+
+## Returns
+
+- *void* - 
+
+### close
+
+
+
+## Parameters
+
+- **callback** (*ErrorCallback*) - signals when the compiler closes
+
+## Returns
+
+- *void* - 
+
